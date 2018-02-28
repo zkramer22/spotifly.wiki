@@ -16,7 +16,7 @@
   * FeatureFilter
   * FeatureHeader
 * FeatureContainer
-  * 
+  * FeatureIndex
 
 ## Your Music Page
 * 
