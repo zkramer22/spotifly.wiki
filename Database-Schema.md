@@ -1,22 +1,22 @@
 ### users
-  * username --string
-  * email_address --string
-  * password_digest --string
-  * session_token --string
-  * premium --boolean
+  * username          --string
+  * email_address     --string
+  * password_digest   --string
+  * session_token     --string
+  * premium           --boolean
 
 ### follows
-  * follower_id
-  * followee_id
+  * follower_id       --integer
+  * followee_id       --integer
 
 ### tracks
-  * name --string
-  * album_id --integer
-  * ord --integer
-  * time --integer
+  * name              --string
+  * album_id          --integer
+  * ord               --integer
+  * time              --integer
 
 ### artists
-  * name  --string
+  * name              --string
 
 ### albums
   * name --string
