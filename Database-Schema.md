@@ -1,35 +1,51 @@
 * users
-  * username............string
-  * email_address.......string
-  * password_digest   --string
-  * session_token     --string
-  * premium           --boolean
-
-* follows
-  * follower_id       --integer
-  * followee_id       --integer
+  * username
+  * email_address
+  * password_digest
+  * session_token
+  * premium
 
 * tracks
-  * name              --string
-  * album_id          --integer
-  * ord               --integer
-  * time              --integer
+  * name
+  * album_id
+  * ord
+  * time
 
 * artists
-  * name              --string
+  * name
 
 * albums
-  * name --string
-  * artist_id --integer
-  * release_date --date
+  * name
+  * artist_id
+  * release_date
 
 * playlists
+  * name
+
+* genres
   * name
 
 * keywords
   * word
 
-* playlistKeyword
+* follows
+  * follower_id
+  * followee_id
+
+* track_artist
+  * track_id
+  * artist_id
+
+* track_keyword
+  * track_id
+  * keyword_id
+
+* track_playlist
+  * track_id
+  * playlist_id
+
+* playlist_keyword
   * keyword_id
   * playlist_id
 
+......to be continued
