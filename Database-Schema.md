@@ -1,34 +1,35 @@
-### users
+* users
   * username          --string
   * email_address     --string
   * password_digest   --string
   * session_token     --string
   * premium           --boolean
 
-### follows
+* follows
   * follower_id       --integer
   * followee_id       --integer
 
-### tracks
+* tracks
   * name              --string
   * album_id          --integer
   * ord               --integer
   * time              --integer
 
-### artists
+* artists
   * name              --string
 
-### albums
+* albums
   * name --string
   * artist_id --integer
   * release_date --date
 
-### playlists
+* playlists
   * name
 
-### keywords
+* keywords
   * word
 
-### playlistKeyword
+* playlistKeyword
   * keyword_id
   * playlist_id
+
