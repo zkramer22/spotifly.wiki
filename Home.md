@@ -1,4 +1,4 @@
-# Welcome to the spotify-clone wiki!
+# Welcome to the spotiFLY wiki!
 
 ## :: main links ::
 ### [component hierarchy](https://github.com/zkramer22/spotify-clone/wiki/Component-Hierarchy)
