@@ -20,7 +20,6 @@
 | field name     | data type     | constraints      | details |
 |----------------|---------------|------------------|---------|
 | `name`         | string        | not null, unique |         |
-
 ***
 
 ### albums
@@ -28,7 +27,7 @@
 |----------------|---------------|------------------|---------|
 | `name`         | string        | not null         |         |
 | `artist_id`    | integer       | not null         |   fk    |
-| `release_date  | date          | not null         |         |
+| `release_date` | date          | not null         |         | <<< ADD THIS
 ***
 
 ### playlists
