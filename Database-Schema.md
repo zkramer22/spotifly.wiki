@@ -27,7 +27,7 @@
 |----------------|---------------|------------------|---------|
 | `name`         | string        | not null         |         |
 | `artist_id`    | integer       | not null         |   fk    |
-| `release_date` | date          | not null         |         | <<< ADD THIS
+| `release_date` | date          | not null         |         |
 ***
 
 ### playlists
